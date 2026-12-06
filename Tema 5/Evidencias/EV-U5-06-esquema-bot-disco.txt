@@ -1,0 +1,24 @@
+# EV-U5-06 Esquema, bot, disco y tareas en produccion (solo lectura)
+corte (servidor): 2026-12-06T04:01:05Z
+
+## Base de datos (solo SELECT)
+tabla staff_access_resets (migracion 0039, M08): NO EXISTE
+filas en drizzle.__drizzle_migrations: 19
+tablas en public: 36
+
+## Bot de WhatsApp (M05)
+apariciones de getNumberId en WhatsAppSession.js del contenedor: 6
+contenedor creado: 2026-12-05T03:39:04.801838648Z
+
+## Almacenamiento
+S3_ENDPOINT=http://minio:9000
+
+## Disco
+/dev/sda1        96G   60G   37G  62% /
+
+## Tarea de cola de WhatsApp: lineas ERR
+[2026-12-05T03:39:08Z] ERR: ni CRON_SECRET ni CRON_TOKEN en el container
+total ERR: 1
+
+## Monitor del servidor (M03) instalado
+no instalado

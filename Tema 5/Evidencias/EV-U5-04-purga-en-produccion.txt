@@ -1,0 +1,23 @@
+# EV-U5-04 Tarea de purga de eventos vencidos en produccion (solo lectura)
+
+## Tarea programada
+0 4 * * * /usr/local/bin/joinfy-purge-expired.sh >> /var/log/joinfy-purge.log 2>&1
+
+## Script instalado: referencias a variables (solo conteo)
+CRON_SECRET: 0   CRON_TOKEN: 3
+
+## Registro /var/log/joinfy-purge.log
+corridas: 202
+respuestas 401: 74
+primera y ultima fecha: 2026-05-11 2026-12-06 
+
+ultima corrida con 401 consecutivo desde:
+[2026-09-24T04:00:01Z] start purge-expired
+
+ultimas 6 lineas:
+[2026-12-04T04:00:02Z] start purge-expired
+curl: (22) The requested URL returned error: 401
+[2026-12-05T04:00:06Z] start purge-expired
+curl: (22) The requested URL returned error: 401
+[2026-12-06T04:00:03Z] start purge-expired
+curl: (22) The requested URL returned error: 401

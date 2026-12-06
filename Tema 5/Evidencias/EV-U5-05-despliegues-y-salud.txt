@@ -1,0 +1,29 @@
+# EV-U5-05 Despliegues y salud de produccion (solo lectura) - corte 2026-12-05 hora local
+
+## Ruta de salud (M03) y portada
+GET /api/health -> HTTP 404   (404 = la ruta no existe en produccion)
+GET joinfy.mx -> HTTP 200 0.839903s   (una sola muestra; no mide disponibilidad)
+
+## Servicios y contenedores
+joinfy-web-ec5481-qdgftj.1.13hubht0znchv8egix0cqz6bd|Up 24 hours
+joinfy-whatsapp-bot.1.9siulkow8j40f7b0jym5smgzp|Up 24 hours
+imagen web: 2026-12-05 03:50:49 +0000 UTC
+imagen bot: 2026-12-04 19:24:32 +0000 UTC
+
+## Commit desplegado (clon de Dokploy)
+a39ac64 2026-12-04 21:47:46 -0600 feat(tj-fest): organizacion: organizadores sin descripcion
+rama: main
+
+## Historial de despliegues conservado por Dokploy (estado | fecha UTC | titulo)
+done|2026-12-05T03:47:53.253Z|feat(tj-fest): organizacion: organizadores sin descripcion
+done|2026-12-05T03:41:17.614Z|feat(tj-fest): organizacion: solo organizadores principales, sin texto de introduccion, su
+cancelled|2026-12-05T03:35:26.678Z|feat(tj-fest): organizacion: solo organizadores principales, sin texto de introduccion, su
+done|2026-12-05T03:07:14.821Z|feat(tj-fest): organizacion: lista de asistentes por grupo, quien preside y oracion de ini
+done|2026-12-05T01:36:28.370Z|feat(invitados): boton para descargar la lista completa por pase (pase, lugares y nombre d
+done|2026-12-04T20:13:33.822Z|fix(whatsapp): el aviso de quien no recibio el mensaje muestra nombre, telefono y motivo s
+done|2026-12-04T20:05:02.870Z|feat(whatsapp): tres mensajes listos (recordatorio, aviso de pago, pago incompleto) con en
+done|2026-12-04T19:21:09.166Z|feat(whatsapp): vincular el WhatsApp del organizador con codigo y mandar mensajes personal
+done|2026-12-04T18:10:59.180Z|fix(plantilla): sin barra superior y vestimenta centrada en Boda · Oro y champagne
+done|2026-12-04T17:53:19.627Z|feat(plantilla): portada con la foto de fondo completa y marco de lineas, sin adornos, con
+done|2026-12-04T17:38:19.663Z|fix(plantilla): el degradado de la portada llega al color del papel antes del borde
+totales / error / cancelados: 11|0|1

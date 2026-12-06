@@ -1,0 +1,22 @@
+# EV-U5-09 Despliegues del bot de WhatsApp con deploy-bot.sh (solo lectura)
+corte (servidor): 2026-12-06T04:13:28Z
+
+## Imagenes previas guardadas por deploy-bot.sh en /var/backups/joinfy (solo nombre, fecha y tamano)
+2026-11-23 20:20 704094838 bot-imagen-previa-20261123T201739Z.tar.gz
+2026-11-23 20:35 704119109 bot-imagen-previa-20261123T203224Z.tar.gz
+
+## Respaldos locales de la base que conserva el servidor (rotacion)
+volcados locales: 7
+
+## Imagenes del bot en Docker
+joinfy-whatsapp-bot:latest  creada 2026-12-04 19:24:32 +0000 UTC
+
+## Contenedor del bot
+creado: 2026-12-05T03:39:04.801838648Z
+apariciones de getNumberId en WhatsAppSession.js: 6
+
+## Interpretacion
+- Los nombres bot-imagen-previa-AAAAMMDDTHHMMSSZ.tar.gz los crea scripts/deploy-bot.sh justo antes de reiniciar el bot (linea "ARCH=..." del script); el script conserva solo las 2 mas recientes.
+- Hay dos archivos del 23-nov-2026 (20:17:39 y 20:32:24 UTC = 14:17 y 14:32 hora local). Coinciden con los commits que corrigen el QR del bot (14:17 y 14:32 locales).
+- No hay ningun archivo posterior: el redespliegue del bot del 4-dic (imagen creada 19:24 UTC, contenedor 5-dic 03:39 UTC) NO dejo imagen previa guardada, lo que indica que no se hizo con el script.
+- No hay evidencia de que se haya ejecutado --rollback.

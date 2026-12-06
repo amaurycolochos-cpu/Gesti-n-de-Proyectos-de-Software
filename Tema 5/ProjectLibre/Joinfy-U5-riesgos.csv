@@ -1,0 +1,21 @@
+﻿ID,Riesgo,Nivel_U3,Probabilidad_hoy,Impacto_hoy,Nivel_hoy,Situacion_hoy
+R-01,Borrar datos reales con la purga,Medio,1,3,Medio,Vigente: la purga nueva no está desplegada; la compuerta PURGE_ENABLED existe solo en la rama.
+R-02,Perder datos por falta de respaldo,Alto,1,3,Medio,"Reducido: 14 de 15 respaldos automáticos correctos. Persisten: sin cifrado propio, álbum sin copia adicional, alertas sin destinatario."
+R-03,Un cambio defectuoso llega a producción,Alto,3,3,Alto,Materializado como exposición: 11 despliegues en unas 10 horas (4 y 5-dic) salieron de main sin verificación automática; 0 con error.
+R-04,Las pruebas tocan servicios reales,Alto,2,3,Alto,"Controlado en la rama (base con nombre de prueba obligatorio, bot falso)."
+R-05,Toma de cuentas por el restablecimiento de acceso,Medio,1,3,Medio,Sin cambio; la función no está en producción.
+R-06,Perder la sesión de WhatsApp al reiniciar el bot,Medio,2,2,Medio,Vigente: el bot se reinició con el script el 23-nov (dos veces) y sin él el 4-dic; la reversión nunca se probó.
+R-07,Alarmas falsas del monitor,Bajo,2,1,Bajo,No aplica hasta instalar el monitor.
+R-08,Cae el servidor completo y nadie se entera,Medio,1,3,Medio,Vigente: no hay monitor externo ni destino de alertas.
+R-09,Instalar la purga nueva antes del despliegue,Medio,1,3,Medio,Vigente (orden documentado).
+R-10,Aplicar mal la migración 0039,Bajo,2,2,Medio,Sube: ahora choca con la 0040 de main (ver R-17).
+R-11,Bloqueo del número de WhatsApp (cliente no oficial),Alto,2,3,Alto,Vigente; además el bot depende de una versión fija de WhatsApp Web.
+R-12,Respaldos ilegibles,Medio,1,3,Medio,Vigente: se comprobó la restauración de respaldos manuales; no la de uno automático.
+R-13,Pruebas E2E frágiles en la CI,Bajo,2,1,Bajo,No aplica hasta publicar la rama.
+R-14,Contraste insuficiente en plantillas de clientes,Medio,3,1,Medio,Vigente (INC-14).
+R-15,Alias duplicado de MinIO,Alto,3,2,Alto,Vigente (INC-10): S3_ENDPOINT sin cambio.
+R-16,Datos privados en registros o capturas,Medio,1,3,Medio,Controlado en este informe: ninguna evidencia contiene secretos ni datos de clientes.
+R-17,"NUEVO. La rama de mejoras diverge de main (14 commits adelante, 56 atrás; 9 archivos modificados en ambos lados; migraciones 0039 y 0040)",,3,2,Alto,Cada día de espera aumenta el costo de integrar.
+R-18,NUEVO. Las alertas se generan pero no llegan a nadie (no hay alert.conf),,3,2,Alto,La falla del respaldo del 29-nov y 74 fallos de la purga no avisaron a ninguna persona.
+R-19,"NUEVO. La purga lleva 74 corridas fallidas; 2 eventos vencidos podrían seguir sin purgar (dato del 21-nov, no re-medido)",,3,2,Alto,Incumple la política de retención mientras M01 no se despliegue.
+R-20,"NUEVO. Disco del servidor al 62 % (55 % el 20-nov): dos mediciones, no una tendencia confirmada",,2,2,Medio,Sin monitor no hay aviso por disco; con M03 habría umbral.

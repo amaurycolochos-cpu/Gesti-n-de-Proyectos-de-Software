@@ -1,0 +1,22 @@
+# EV-U5-02 GitHub (solo lectura) - corte 2026-12-05
+## Ramas remotas (git ls-remote --heads)
+ede9956 refs/heads/feat/pago-asistentes
+a39ac64 refs/heads/main
+096e5c6 refs/heads/whatsapp-numero-unico
+
+## Ejecuciones de GitHub Actions (gh run list)
+(sin salida = ninguna ejecucion registrada)
+
+## Incidencias, solicitudes de cambio y versiones
+issues: 0
+pull requests: 0
+releases: 0
+
+## Permisos (alcances) del token de la cuenta activa
+  ✓ Logged in to github.com account amaurycolochos7 
+  - Token scopes: 'gist', 'read:org', 'repo'
+
+## Archivos de CI en main remoto
+404 Not Found: no existe .github/workflows en main remoto
+
+Nota: la rama de trabajo (mejoras/plan-u3) y la rama produccion NO existen en el remoto.

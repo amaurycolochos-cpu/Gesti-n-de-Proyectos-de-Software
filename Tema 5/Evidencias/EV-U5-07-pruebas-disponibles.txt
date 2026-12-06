@@ -1,0 +1,16 @@
+# EV-U5-07 Pruebas disponibles (conteo estatico, sin ejecutar) - corte 2026-12-05
+No se ejecuto Vitest ni Playwright en esta revision: exigen preparar una base de pruebas y aplicar migraciones (prohibido por la restriccion de solo lectura) y el arbol de trabajo tiene cambios sin confirmar de otras sesiones.
+
+Archivos de prueba en el commit validado 12b5547: 57 en tests/ + 4 especificaciones E2E
+Archivos de prueba en origin/main:                56 en tests/ + 0 especificaciones E2E
+
+Ultima ejecucion registrada (Unidad 3, 2026-11-21): ver Unidad3-referencia/EV-03-vitest-final.txt y EV-05-e2e-playwright.txt
+
+## Lineas de resumen de EV-03 (Vitest, 2026-11-21)
+    at startTests (file:///c:/Users/Amaury/.gemini/antigravity/scratch/joinfy/node_modules/@vitest/runner/dist/index.js:1271:3)
+ Test Files  57 passed (57)
+      Tests  417 passed (417)
+
+## Lineas de resumen de EV-05 (Playwright, 2026-11-21)
+  10 passed (32.2s)
+  10 passed (31.2s)

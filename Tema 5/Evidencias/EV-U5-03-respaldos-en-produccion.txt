@@ -1,0 +1,93 @@
+# EV-U5-03 Respaldo automatico en produccion (solo lectura)
+corte (reloj del servidor): 2026-12-06T04:00:57Z
+
+## Tarea programada
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+10 3 * * * root /usr/local/bin/joinfy-backup.sh >> /var/log/joinfy-backup.log 2>&1
+
+## Ultima marca de respaldo bueno
+epoch=1796526609  fecha=2026-12-06T03:10:09Z
+
+## Archivos de configuracion de alertas en /etc/joinfy (solo nombres)
+cron-token
+
+## Resumen
+inicios: 15  terminados: 14  fallos: 1
+
+## Registro completo /var/log/joinfy-backup.log
+[2026-11-22T03:10:03Z] inicio respaldo joinfy-db-20261122T031001Z.dump
+[2026-11-22T03:10:06Z] volcado ok: 3105829 bytes, 36 tablas con datos
+[2026-11-22T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261122T031001Z.dump","bytes":3105829,"sha256":"0dc4ddd6e918b4beafc4d3db7e0c5d6815b43fe403c3ad64f5771fb29a04a4c5","poda":{"conservados":3,"borrados":0}}
+[2026-11-22T03:10:09Z] assets: {"origen":148,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-11-22T03:10:09Z] respaldo terminado
+[2026-11-23T03:10:03Z] inicio respaldo joinfy-db-20261123T031002Z.dump
+[2026-11-23T03:10:05Z] volcado ok: 3106140 bytes, 36 tablas con datos
+[2026-11-23T03:10:10Z] base subida: {"key":"_backups/db/joinfy-db-20261123T031002Z.dump","bytes":3106140,"sha256":"df41bcf6c06bd24a6d27402f009d254ee1a2c261b01e26b8b5a470c29e3e31b3","poda":{"conservados":4,"borrados":0}}
+[2026-11-23T03:10:11Z] assets: {"origen":148,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-11-23T03:10:11Z] respaldo terminado
+[2026-11-24T03:10:01Z] inicio respaldo joinfy-db-20261124T031001Z.dump
+[2026-11-24T03:10:06Z] volcado ok: 3112713 bytes, 36 tablas con datos
+[2026-11-24T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261124T031001Z.dump","bytes":3112713,"sha256":"27bd0aa6ad2bb0a899508442f14cbc4ece1c919e48910e5d0967df6ec90bc780","poda":{"conservados":5,"borrados":0}}
+[2026-11-24T03:10:10Z] assets: {"origen":148,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-11-24T03:10:10Z] respaldo terminado
+[2026-11-25T03:10:02Z] inicio respaldo joinfy-db-20261125T031001Z.dump
+[2026-11-25T03:10:06Z] volcado ok: 3113643 bytes, 36 tablas con datos
+[2026-11-25T03:10:09Z] base subida: {"key":"_backups/db/joinfy-db-20261125T031001Z.dump","bytes":3113643,"sha256":"977bb24f09439bb728c5e43957789ff26c596eea4fe781454bb3b03752a0dfb9","poda":{"conservados":6,"borrados":0}}
+[2026-11-25T03:10:11Z] assets: {"origen":153,"copiados":5,"bytesCopiados":23165863,"borradosDelRespaldo":0}
+[2026-11-25T03:10:11Z] respaldo terminado
+[2026-11-26T03:10:01Z] inicio respaldo joinfy-db-20261126T031001Z.dump
+[2026-11-26T03:10:04Z] volcado ok: 3113643 bytes, 36 tablas con datos
+[2026-11-26T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261126T031001Z.dump","bytes":3113643,"sha256":"e8d58f251aee4d4882335eb3e384f507451c2523116611b71c4934f9670b21c9","poda":{"conservados":7,"borrados":0}}
+[2026-11-26T03:10:09Z] assets: {"origen":153,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-11-26T03:10:09Z] respaldo terminado
+[2026-11-27T03:10:01Z] inicio respaldo joinfy-db-20261127T031001Z.dump
+[2026-11-27T03:10:05Z] volcado ok: 3114305 bytes, 36 tablas con datos
+[2026-11-27T03:10:07Z] base subida: {"key":"_backups/db/joinfy-db-20261127T031001Z.dump","bytes":3114305,"sha256":"0ae979491d78d8a39ed4c64352fb99c41fc8d243316a0db0da589116b5f63f86","poda":{"conservados":8,"borrados":0}}
+[2026-11-27T03:10:08Z] assets: {"origen":153,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-11-27T03:10:08Z] respaldo terminado
+[2026-11-28T03:10:03Z] inicio respaldo joinfy-db-20261128T031001Z.dump
+[2026-11-28T03:10:06Z] volcado ok: 3114604 bytes, 36 tablas con datos
+[2026-11-28T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261128T031001Z.dump","bytes":3114604,"sha256":"9b1f9aaeb08955ec8ee31b289b063dc774df9d2971c258ebe216e083b0e24e5a","poda":{"conservados":9,"borrados":0}}
+[2026-11-28T03:10:09Z] assets: {"origen":153,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-11-28T03:10:09Z] respaldo terminado
+[2026-11-29T03:10:03Z] inicio respaldo joinfy-db-20261129T031002Z.dump
+[2026-11-29T03:10:06Z] volcado ok: 3114669 bytes, 36 tablas con datos
+[2026-11-29T03:10:08Z] ALERTA backup: el respaldo fallo: subida de la base a R2: An error was encountered in a non-retryable streaming request.
+ERROR: InternalError: We encountered an internal error. Please try again.
+[2026-11-29T03:10:08Z] FALLO: subida de la base a R2: An error was encountered in a non-retryable streaming request.
+ERROR: InternalError: We encountered an internal error. Please try again.
+[2026-11-30T03:10:02Z] inicio respaldo joinfy-db-20261130T031001Z.dump
+[2026-11-30T03:10:06Z] volcado ok: 3164145 bytes, 36 tablas con datos
+[2026-11-30T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261130T031001Z.dump","bytes":3164145,"sha256":"ef8578c67381ae03260ca38493d95f25a7003e22f10e89ee68f8d7032cedfe34","poda":{"conservados":10,"borrados":0}}
+[2026-11-30T03:10:09Z] assets: {"origen":153,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-11-30T03:10:09Z] respaldo terminado
+[2026-12-01T03:10:03Z] inicio respaldo joinfy-db-20261201T031002Z.dump
+[2026-12-01T03:10:06Z] volcado ok: 3191749 bytes, 36 tablas con datos
+[2026-12-01T03:10:09Z] base subida: {"key":"_backups/db/joinfy-db-20261201T031002Z.dump","bytes":3191749,"sha256":"159fb818c5f82d338cbadbb9473c0f3e58c93c40440979778dcc0cc6eea6fe62","poda":{"conservados":11,"borrados":0}}
+[2026-12-01T03:10:10Z] assets: {"origen":153,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-12-01T03:10:10Z] respaldo terminado
+[2026-12-02T03:10:02Z] inicio respaldo joinfy-db-20261202T031001Z.dump
+[2026-12-02T03:10:05Z] volcado ok: 3225440 bytes, 36 tablas con datos
+[2026-12-02T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261202T031001Z.dump","bytes":3225440,"sha256":"62cf1bc7a0be4464c5f10d2f4126787a3809ee00b5ca33749a3dfa0034d34966","poda":{"conservados":12,"borrados":0}}
+[2026-12-02T03:10:09Z] assets: {"origen":153,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-12-02T03:10:09Z] respaldo terminado
+[2026-12-03T03:10:02Z] inicio respaldo joinfy-db-20261203T031001Z.dump
+[2026-12-03T03:10:06Z] volcado ok: 3227976 bytes, 36 tablas con datos
+[2026-12-03T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261203T031001Z.dump","bytes":3227976,"sha256":"13312f7e4c752d76690ae3eb1821ab9760bedf216168d638ebec891307e7ef25","poda":{"conservados":13,"borrados":0}}
+[2026-12-03T03:10:09Z] assets: {"origen":153,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-12-03T03:10:09Z] respaldo terminado
+[2026-12-04T03:10:03Z] inicio respaldo joinfy-db-20261204T031002Z.dump
+[2026-12-04T03:10:07Z] volcado ok: 3284788 bytes, 36 tablas con datos
+[2026-12-04T03:10:10Z] base subida: {"key":"_backups/db/joinfy-db-20261204T031002Z.dump","bytes":3284788,"sha256":"5b9a0f4db0d5e8aea69d969f47b0a866600e2e6dafa0abb5c9850fda93fa2269","poda":{"conservados":14,"borrados":0}}
+[2026-12-04T03:10:15Z] assets: {"origen":163,"copiados":10,"bytesCopiados":72541958,"borradosDelRespaldo":0}
+[2026-12-04T03:10:15Z] respaldo terminado
+[2026-12-05T03:10:04Z] inicio respaldo joinfy-db-20261205T031002Z.dump
+[2026-12-05T03:10:07Z] volcado ok: 5424308 bytes, 37 tablas con datos
+[2026-12-05T03:10:09Z] base subida: {"key":"_backups/db/joinfy-db-20261205T031002Z.dump","bytes":5424308,"sha256":"35782eed2412a0396d65dad5cd7e917c11702ebdef6635a7c98dd3d73cbe1afe","poda":{"conservados":15,"borrados":0}}
+[2026-12-05T03:10:10Z] assets: {"origen":163,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-12-05T03:10:10Z] respaldo terminado
+[2026-12-06T03:10:02Z] inicio respaldo joinfy-db-20261206T031001Z.dump
+[2026-12-06T03:10:05Z] volcado ok: 10288477 bytes, 37 tablas con datos
+[2026-12-06T03:10:08Z] base subida: {"key":"_backups/db/joinfy-db-20261206T031001Z.dump","bytes":10288477,"sha256":"d877b65c9c3e179ef9cabb36dafd54fd48a355a2c27a3b6984ca3d41c581a760","poda":{"conservados":16,"borrados":0}}
+[2026-12-06T03:10:09Z] assets: {"origen":163,"copiados":0,"bytesCopiados":0,"borradosDelRespaldo":0}
+[2026-12-06T03:10:09Z] respaldo terminado

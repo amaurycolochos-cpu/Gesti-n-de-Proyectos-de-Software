@@ -1,0 +1,73 @@
+# EV-U5-01 Estado del repositorio (solo lectura) - corte 2026-12-05 hora local
+
+## Commits de la rama mejoras/plan-u3 sobre main de la Unidad 3 (729d9c8)
+12b5547|2026-11-20T23:32:42-06:00|test(e2e): la siembra vacia los contadores de limite de intentos
+7685bd8|2026-11-20T23:26:06-06:00|test(ui): recorrido en celular del panel de la cola y del restablecimiento de acceso; corrige el dialogo cortado
+9d39dae|2026-11-20T22:57:22-06:00|perf(a11y): fotos de demostracion en WebP, logos con tamano real y accesibilidad (M10)
+72de705|2026-11-20T22:38:54-06:00|feat(bot): despliegue con plan de solo lectura, imagen previa guardada, verificacion de sesion y reversion (M05)
+48339ed|2026-11-20T22:35:56-06:00|ci: verificacion obligatoria y despliegue desde la rama produccion (M04)
+78c4be7|2026-11-20T22:35:00-06:00|test(e2e): pruebas de extremo a extremo con Playwright (M09)
+740b6cb|2026-11-20T22:14:07-06:00|feat(whatsapp): panel de supervision de la cola y alerta de salud (M06)
+d78efe4|2026-11-20T22:11:08-06:00|feat(auth): restablecimiento supervisado del acceso del personal (M08)
+9fa2efe|2026-11-20T22:05:08-06:00|feat(observabilidad): ruta de salud, registro de errores, pantallas de error y carga, monitor del servidor
+8376a36|2026-11-20T22:01:05-06:00|feat(operacion): purga con vista previa y compuerta, respaldos a R2 y alertas de tareas
+d08ccee|2026-11-20T21:53:24-06:00|chore(calidad): ESLint sin errores, pruebas ejecutables con base aislada y migraciones reproducibles
+
+## Commits posteriores en la rama (no son M01-M10)
+028dc9d|2026-12-04T21:47:46-06:00|feat(tj-fest): organizacion: organizadores sin descripcion
+d01a33b|2026-12-04T21:24:23-06:00|feat(tj-fest): organizacion: solo organizadores principales, sin texto de introduccion, supervisores ni programa
+454d141|2026-12-04T21:04:52-06:00|feat(tj-fest): organizacion: lista de asistentes por grupo, quien preside y oracion de inicio; sin finanzas ni gastos
+
+## Divergencia con origin/main (local, sin fetch)
+ultimo commit de origin/main: a39ac64 2026-12-04T21:47:46-06:00
+commits en la rama que no estan en origin/main: 14
+commits en origin/main que no estan en la rama:  56
+base comun: 729d9c8
+M01-M10 en origin/main (merge-base --is-ancestor):
+  d08ccee NO
+  8376a36 NO
+  9fa2efe NO
+  d78efe4 NO
+  740b6cb NO
+  78c4be7 NO
+  48339ed NO
+  72de705 NO
+  9d39dae NO
+  7685bd8 NO
+  12b5547 NO
+
+## Archivos modificados en ambos lados desde 729d9c8
+app/collage/collage-cliente.tsx
+app/panel/events/[slug]/guests/edit-modal.tsx
+app/panel/events/[slug]/guests/send-invitation-modal.tsx
+db/migrations/meta/_journal.json
+lib/auth/audit.ts
+lib/qr-token.ts
+templates/tj-fest/bienvenida.tsx
+templates/tj-fest/parts.tsx
+tests/security/paid-attendance-comprobante.test.ts
+
+## Tamano de la rama M01-M10
+ 162 files changed, 4705 insertions(+), 191 deletions(-)
+
+## Migraciones 0036 en adelante
+origin/main:
+db/migrations/0004_exotic_marrow.sql
+db/migrations/0036_encuesta_mas_canciones.sql
+db/migrations/0037_fotos_del_collage_por_persona.sql
+db/migrations/0038_playlist_canciones.sql
+db/migrations/0040_whatsapp_propio_envios.sql
+rama (12b5547):
+db/migrations/0004_exotic_marrow.sql
+db/migrations/0036_encuesta_mas_canciones.sql
+db/migrations/0037_fotos_del_collage_por_persona.sql
+db/migrations/0038_playlist_canciones.sql
+db/migrations/0039_staff_access_resets.sql
+
+## Archivos de prueba
+rama: 57 archivos en tests/ y 4 especificaciones en e2e/
+origin/main: 56 archivos en tests/ y 0 en e2e/
+
+## Flujos de CI
+rama: 2  archivos en .github/workflows
+origin/main: 0 archivos en .github/workflows
